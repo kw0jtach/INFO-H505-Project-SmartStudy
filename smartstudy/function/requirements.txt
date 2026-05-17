@@ -1,0 +1,7 @@
+functions-framework==3.*
+google-cloud-storage
+pymongo[srv]
+pypdf
+langchain
+langchain-google-vertexai
+langchain-text-splitters
